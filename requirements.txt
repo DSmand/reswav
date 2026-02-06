@@ -1,0 +1,5 @@
+numpy>=1.21.0
+scipy>=1.7.0
+python-osc>=1.8.0
+pylsl>=1.16.0
+muselsl>=2.1.0
